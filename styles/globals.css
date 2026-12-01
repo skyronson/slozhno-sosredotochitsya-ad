@@ -1,9 +1,13 @@
-/* Глобальные стили для проекта, их можно дополнять и менять по желанию */
+/* Глобальные стили для проекта */
 
 *,
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+html {
+  block-size: 100%;
 }
 
 body {
@@ -22,7 +26,9 @@ p {
   margin: 0;
 }
 
-ul {
+ul,
+ol,
+li {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -39,4 +45,26 @@ a {
   font-family: inherit;
   font-size: inherit;
   line-height: inherit;
+  border: none;
+  background: transparent;
+  padding: 0;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+/* Скрытый от скринридеров декоративный элемент */
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
